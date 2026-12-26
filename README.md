@@ -176,28 +176,27 @@ Content-based movie recommendation engine that uses NLP on movie metadata and co
 [📂 Source Code](https://github.com/amanshah362/Movie-Recommendation-System)
 
 </td>
-</tr>
-<tr>
+</tr><tr>
 <td width="50%" valign="top">
 
-### 😀 Real-Time Sentiment Analysis
+### 🤖 LangGraph ChatBot
 
-<img src="https://img.shields.io/badge/Accuracy-91%25-2EA043?style=flat-square"/> <img src="https://img.shields.io/badge/BERT-F0B429?style=flat-square"/> <img src="https://img.shields.io/badge/Dashboard-0969DA?style=flat-square"/>
+<img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square"/> <img src="https://img.shields.io/badge/Agentic_AI-8250DF?style=flat-square"/> <img src="https://img.shields.io/badge/MCP-0969DA?style=flat-square"/>
 
-BERT-based sentiment classifier for social media monitoring, with a real-time visualization dashboard.
+An intelligent conversational AI chatbot built with LangGraph, featuring agentic workflows, tool integration, and multi-step reasoning.
 
-[🔗 Live Demo](#) &nbsp;•&nbsp; [📂 Source Code](#)
+[📂 Source Code](https://github.com/amanshah362/LangGraph-ChatBot)
 
 </td>
 <td width="50%" valign="top">
 
-### 🎥 Deepfake Detection System
+### ✍️ Blog Writing Agent
 
-<img src="https://img.shields.io/badge/Accuracy-96%25-2EA043?style=flat-square"/> <img src="https://img.shields.io/badge/CNN-0969DA?style=flat-square"/> <img src="https://img.shields.io/badge/MobileNet-8250DF?style=flat-square"/>
+<img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square"/> <img src="https://img.shields.io/badge/AI_Agents-8250DF?style=flat-square"/> <img src="https://img.shields.io/badge/LLM-0969DA?style=flat-square"/>
 
-CNN-based detection using transfer learning with MobileNet to verify video authenticity.
+An AI-powered blog writing agent built with LangGraph to automate blog planning, content generation, section writing, and final content assembly.
 
-[🔗 Live Demo](#) &nbsp;•&nbsp; [📂 Source Code](#)
+[📂 Source Code](https://github.com/amanshah362/Blog-Writing-Agent)
 
 </td>
 </tr>
