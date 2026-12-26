@@ -236,14 +236,16 @@ flowchart LR
     D --> E([💬 NLP])
     E --> F([🔗 LLM & LangChain])
     F --> G([🕸️ Agentic AI & LangGraph])
+    G --> H([📊 LLM Evaluation])
+    H --> I([✨ Google GenAI SDK])
 
     classDef done fill:#0D1117,stroke:#4ECDC4,stroke-width:2px,color:#4ECDC4
     classDef current fill:#0D1117,stroke:#FF6B6B,stroke-width:3px,color:#FF6B6B
     classDef goal fill:#0D1117,stroke:#FFD93D,stroke-width:3px,color:#FFD93D
 
-    class A,B,C,D,E done
-    class F current
-    class G goal
+    class A,B,C,D,E,F done
+    class G current
+    class H goal
 ```
 
 <div align="center">
